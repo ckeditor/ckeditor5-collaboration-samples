@@ -18,8 +18,8 @@
     "@angular/platform-browser": "^21.2.26",
     "@ckeditor/ckeditor5-angular": "13.1.0",
     "ckbox": "2.14.0",
-    "ckeditor5": "49.1.0",
-    "ckeditor5-premium-features": "49.1.0"
+    "ckeditor5": "49.2.0",
+    "ckeditor5-premium-features": "49.2.0"
   },
   "devDependencies": {
     "@angular/build": "^21.2.30",
