@@ -15,9 +15,14 @@ allowBuilds:
   unrs-resolver: true
 
 overrides:
+  'css-what@^7': '^8.1.0'
   'glob@^13': '^14.0.3'
   'minimatch@^10': '^11.0.3'
+  'pacote@^21>@npmcli/run-script@^10': '^11.0.1'
+  'pacote@^21>tar@^7': '^8.2.1'
+  'protobufjs@^7': '^7.6.6'
   'sass>@parcel/watcher': '-'
+  'semver@^7': '^7.8.6'
 
 minimumReleaseAge: 4320 # 3 days
 minimumReleaseAgeExclude:
