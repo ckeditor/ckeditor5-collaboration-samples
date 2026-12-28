@@ -22,7 +22,7 @@
     "ckeditor5-premium-features": "49.3.2"
   },
   "devDependencies": {
-    "@angular/build": "^21.2.30",
+    "@angular/build": "^21.2.34",
     "@angular/cli": "^21.2.30",
     "@angular/compiler-cli": "^21.2.26",
     "typescript": "~5.9.3"
